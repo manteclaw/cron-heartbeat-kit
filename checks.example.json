@@ -1,0 +1,7 @@
+[
+  {"name": "nightly-backup", "period_seconds": 86400, "grace_seconds": 7200,
+   "schedule": "30 2 * * *", "tz": "America/New_York"},
+  {"name": "hourly-sync", "period_seconds": 3600, "grace_seconds": 1800},
+  {"name": "retired-job", "period_seconds": 86400, "grace_seconds": 3600,
+   "paused": true}
+]
